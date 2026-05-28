@@ -60,7 +60,7 @@ class Student extends Person {
 
 const student1 = new Student("Sowrov", 21, "A+");
 console.log(student1.getDetails());
-
+ 
 
 
 ///////////////// Problem - 07 //////////////
